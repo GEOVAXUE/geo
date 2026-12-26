@@ -231,6 +231,84 @@ h1 {
     opacity: .9;
 }
 
+/* КАЗИНО БЛОКИ */
+.casino-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.casino {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
+    border: 1px solid var(--border);
+    text-decoration: none;
+    color: #fff;
+    transition: transform .18s, filter .18s;
+}
+
+.casino:hover {
+    filter: brightness(1.08);
+}
+
+.casino:active {
+    transform: scale(.98);
+}
+
+.casino-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 21px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.06);
+    overflow: hidden;
+}
+
+.casino-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.casino-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.casino-name {
+    font-size: 15px;
+    font-weight: 850;
+    letter-spacing: .3px;
+}
+
+.casino-desc {
+    margin-top: 3px;
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.4;
+}
+
+.casino-promo {
+    margin-top: 3px;
+    font-size: 10px;
+    color: #ffcf91;
+    font-weight: 700;
+}
+
+.casino-arrow {
+    font-size: 19px;
+    opacity: .8;
+}
+
 .manual {
     margin-top: 14px;
     padding: 17px;
@@ -394,6 +472,14 @@ h1 {
     .channel-name {
         font-size: 12px;
     }
+
+    .casino {
+        padding: 10px 12px;
+    }
+
+    .casino-name {
+        font-size: 14px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -455,6 +541,49 @@ h1 {
             <span class="arrow">↗</span>
         </a>
 
+        <!-- КАЗИНО -->
+        <div class="section-title" style="margin-top: 22px;">Бонусы от GEO</div>
+
+        <div class="casino-list">
+            <!-- SPINTO -->
+            <a
+                href="https://myadsdeal.com/l/6aada509cb8e51c86d0c4962"
+                class="casino"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span class="casino-icon">
+                    <img
+                        src="https://spintocasino-official.pro/uploads/asa-1.webp"
+                        alt="Spinto"
+                        onerror="this.style.display='none'; this.parentElement.textContent='🎰';"
+                    >
+                </span>
+                <span class="casino-info">
+                    <span class="casino-name">SPINTO</span>
+                    <span class="casino-desc">до 300 000 ₽ + 500 FS</span>
+                    <span class="casino-promo">Промокод: BONUSOTGEO</span>
+                </span>
+                <span class="casino-arrow">↗</span>
+            </a>
+
+            <!-- LUCKY BEAR -->
+            <a
+                href="https://clck.ru/3XSsUx"
+                class="casino"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span class="casino-icon">🐻</span>
+                <span class="casino-info">
+                    <span class="casino-name">LUCKY BEAR</span>
+                    <span class="casino-desc">случайная сумма за регистрацию</span>
+                    <span class="casino-promo">Промокод: BONUSOTGEO</span>
+                </span>
+                <span class="casino-arrow">↗</span>
+            </a>
+        </div>
+
         <section class="manual">
             <div class="manual-heading">
                 <div class="search-icon">⌕</div>
@@ -489,7 +618,7 @@ h1 {
         <div class="notice">
             <span>🔒</span>
             <span>
-                <strong>Если Telegram не открывается</strong><br>
+                <strong>Если ничего не открывается</strong><br>
                 Попробуй включить VPN и повторно перейти по ссылке.
             </span>
         </div>
